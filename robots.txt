@@ -1,0 +1,3 @@
+# Preview: não indexar. Trocar no release (ver docs/DEPLOYMENT.md).
+User-agent: *
+Disallow: /
