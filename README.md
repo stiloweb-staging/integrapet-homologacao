@@ -1,1 +1,1 @@
-Homologacao do site INTEGRAPET Hospital Veterinario. Somente o build estatico publico, gerado do repositorio privado (branch claude/final-polish, commit dda0af9). Nao e o site oficial; todas as paginas sao noindex. Dados nao confirmados ficam ocultos.
+Homologacao do site INTEGRAPET Hospital Veterinario. Somente o build estatico publico, gerado do repositorio privado (branch claude/final-polish, commit 84401af). Nao e o site oficial; todas as paginas sao noindex. Dados nao confirmados ficam ocultos.
